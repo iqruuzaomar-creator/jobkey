@@ -1,6 +1,7 @@
 <?php
 
 
+
 $fastnamee ="sacdiyo";
 $lastnamee ="sacdiyo";
 $age =20;
